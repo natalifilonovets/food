@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12283d">
+  <title>Minions: The Lunchbox Mission</title>
+  <link rel="icon" type="image/webp" href="assets/props/banana.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <link rel="stylesheet" href="factory.css">
+  <link rel="stylesheet" href="packing.css">
+  <link rel="stylesheet" href="menu.css">
+  <script defer src="menu.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="factory.js"></script>
+  <script defer src="packing.js"></script>
+</head>
+<body>
+  <header class="top">
+    <button id="home" class="quiet">Home</button>
+    <div class="score"><div class="banana-collection" aria-hidden="true"><img src="assets/props/banana.webp" alt=""><img src="assets/props/banana.webp" alt=""><img src="assets/props/banana.webp" alt=""><img src="assets/props/banana.webp" alt=""></div><strong id="score" aria-label="Banana collection">0 / 48</strong><progress id="total" max="48" value="0" aria-label="Total progress"></progress></div>
+    <div class="menu-hud-stations" aria-label="Stations completed" hidden>
+      <img src="assets/factory/gear.webp" alt=""><strong id="menu-completed">0 / 4</strong>
+    </div>
+    <div class="top-controls">
+      <button id="sound" class="quiet" aria-pressed="false">Sound off</button>
+      <button id="menu-reset" class="quiet" aria-label="Restart game" title="Restart game" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.4 6M4 5v6h6"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="game"></main>
+  <dialog id="reset">
+    <form method="dialog">
+      <h2>Play again?</h2>
+      <p>This clears your bananas and progress.</p>
+      <div class="actions"><button value="cancel" autofocus>Cancel</button><button class="primary" value="reset">Start over</button></div>
+    </form>
+  </dialog>
+  <noscript>Please turn on JavaScript to play.</noscript>
+</body>
+</html>
